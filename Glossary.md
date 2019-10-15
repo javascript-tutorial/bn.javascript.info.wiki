@@ -25,6 +25,7 @@ List of commonly used words in English
 | **K** |
 | **L** |
 | **M** |
+|       | Message | ম্যাসেজ |
 | **N** |
 | **O** |
 | **P** |
