@@ -13,6 +13,7 @@ List of commonly used words in English
 | **E** | Error | এরর |
 |       | Error Message | এরর মেসেজ |
 |       | Error Handling | এরর হ্যান্ডলিং |
+|       | Execute | এক্সিকিউট |
 | **F** |
 |       | Function | ফাংশন |
 | **G** |
@@ -34,6 +35,7 @@ List of commonly used words in English
 | **U** |
 | **V** |
 | **W** |
+|       | Web page | ওয়েব পেইজ |
 | **X** |
 | **Y** |
 | **Z** |
