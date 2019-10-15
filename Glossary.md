@@ -10,7 +10,9 @@ List of commonly used words in English
 |       | Client | ক্লায়েন্ট |
 | **D** |
 |       | Define | নির্ধারণ |
-| **E** |
+| **E** | Error | এরর |
+|       | Error Message | এরর মেসেজ |
+|       | Error Handling | এরর হ্যান্ডলিং |
 | **F** |
 |       | Function | ফাংশন |
 | **G** |
