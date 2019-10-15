@@ -32,6 +32,8 @@ List of commonly used words in English
 | **Q** |
 | **R** |
 | **S** |
+|       | Semicolon | সেমিকোলন |
+|       | Statement | স্টেটমেন্ট |
 | **T** |
 | **U** |
 | **V** |
