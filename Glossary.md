@@ -2,11 +2,11 @@ List of commonly used words in English
 
 | Letter        | English     | Bengali    |
 |:-------------:|:-----------:|:---------:|
-| **A** |
+| **A** | Automatic | স্বয়ংক্রিয় |
 |       | Algorithm | এলগরিদম |
 | **B** |
 |       | Browser | ব্রাউজার |
-| **C** |
+| **C** | CSS | CSS |
 |       | Client | ক্লায়েন্ট |
 | **D** |
 |       | Define | নির্ধারণ |
@@ -18,16 +18,16 @@ List of commonly used words in English
 |       | Function | ফাংশন |
 | **G** |
 |       | Guide | গাইড |
-| **H** |
-| **I** |
+| **H** | HTML | HTML |
+| **I** | Insert | ইনসার্ট |
 | **J** |
 |       | Javascript | জাভাস্ক্রিপ্ট |
 | **K** |
 | **L** |
-| **M** |
+| **M** | Mozilla | মোজিলা |
 |       | Message | ম্যাসেজ |
 | **N** |
-| **O** |
+| **O** | Opera | অপেরা |
 | **P** |
 | **Q** |
 | **R** |
@@ -36,7 +36,7 @@ List of commonly used words in English
 |       | Statement | স্টেটমেন্ট |
 | **T** |
 | **U** |
-| **V** |
+| **V** | V8 | V8 |
 | **W** |
 |       | Web page | ওয়েব পেইজ |
 | **X** |
