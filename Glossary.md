@@ -37,6 +37,7 @@ List of commonly used words in English
 | **O** |
 |       | Opera | অপেরা |
 | **P** |
+|       | PHP | PHP |
 | **Q** |
 | **R** |
 | **S** |
