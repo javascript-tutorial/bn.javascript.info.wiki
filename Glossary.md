@@ -42,6 +42,8 @@ List of commonly used words in English
 | **S** |
 |       | Semicolon | সেমিকোলন |
 |       | Statement | স্টেটমেন্ট |
+|       | String | স্ট্রিং |
+|       | Server | সার্ভার |
 | **T** |
 | **U** |
 | **V** |
