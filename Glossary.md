@@ -12,6 +12,7 @@ List of commonly used words in English
 |       | Client | ক্লায়েন্ট |
 |       | CSS | CSS |
 |       | Comment | মন্তব্য |
+|       | cache | cache |
 | **D** |
 |       | Define | নির্ধারণ |
 | **E** |
