@@ -34,6 +34,7 @@ List of commonly used words in English
 |       | Message | ম্যাসেজ |
 |       | Mozilla | মোজিলা |
 | **N** |
+|       | Node.js | Node.js |
 | **O** |
 |       | Opera | অপেরা |
 | **P** |
