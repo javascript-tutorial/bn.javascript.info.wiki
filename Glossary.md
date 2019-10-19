@@ -5,6 +5,7 @@ List of commonly used words in English
 | **A** |
 |       | Algorithm | এলগরিদম |
 |       | Automatic | স্বয়ংক্রিয় |
+|       | Advanced | অ্যাডভান্সড |
 | **B** |
 |       | Browser | ব্রাউজার |
 | **C** |
