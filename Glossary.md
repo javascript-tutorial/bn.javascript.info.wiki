@@ -53,6 +53,7 @@ List of commonly used words in English
 | **U** |
 | **V** |
 |       | V8 | V8 |
+|       | Value | ভ্যালু |
 | **W** |
 |       | Web page | ওয়েব পেইজ |
 | **X** |
